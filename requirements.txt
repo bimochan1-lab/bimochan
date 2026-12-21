@@ -1,0 +1,5 @@
+customtkinter>=5.2.2
+tkintermapview>=1.29
+requests>=2.31
+pillow>=10.0
+pyinstaller>=6.3
